@@ -8,7 +8,8 @@ jobs:
       only: master
 
     steps:
-      - checkout
+      - checkout:
+          path: reviewapp
 
       - run:
           name: Run Flutter doctor
